@@ -1,0 +1,155 @@
+[
+  {
+    "trigger": {
+      "url-filter": "doubleclick.net",
+      "load-type": ["third-party"]
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "googlesyndication.com",
+      "load-type": ["third-party"]
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "googleadservices.com"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "googletagmanager.com"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "googletagservices.com"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "google-analytics.com"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/api/stats/ads"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/ptracking"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/youtubei/v1/player/ad_break"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/get_video_info"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/api/stats/playback"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/youtubei/v1/player/ad_break"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/youtubei/v1/next/ad"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/get_midroll_info"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com/api/stats/atr"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "google.com/pagead"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "static.doubleclick.net"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "pubads.g.doubleclick.net"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "securepubads.g.doubleclick.net"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "adservice.google.com"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "pagead2.googlesyndication.com"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "googleads.g.doubleclick.net"
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": {
+      "url-filter": "innertube.youtube.com"
+    },
+    "action": { "type": "css-display-none", "selector": ".ytd-display-ad-renderer, ytd-ad-slot-renderer, #player-ads, .ytp-ad-module, .ytp-ad-player-overlay, .ytp-ad-image-overlay, ytd-promoted-sparkles-web-renderer, ytd-promoted-video-renderer, .ytd-in-feed-ad-layout-renderer, ytd-banner-promo-renderer, ytd-statement-banner-renderer" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com"
+    },
+    "action": { "type": "css-display-none", "selector": ".ytp-ad-module, .ytp-ad-player-overlay, .ytp-ad-image-overlay, .ytp-ad-text-overlay, #player-ads, .ytd-display-ad-renderer, ytd-ad-slot-renderer, ytd-ad-slot-renderer, ytd-promoted-sparkles-web-renderer, ytd-promoted-video-renderer, ytd-in-feed-ad-layout-renderer, ytd-banner-promo-renderer, ytd-statement-banner-renderer, ytd-companion-slot-renderer, .ytp-paid-content-overlay, ytd-rich-item-renderer:has(ytd-promoted-video-renderer)" }
+  },
+  {
+    "trigger": {
+      "url-filter": "youtube.com",
+      "if-domain": ["*.youtube.com"]
+    },
+    "action": { "type": "css-display-none", "selector": "tp-yt-paper-dialog:has(ytd-popup-container), .ytp-ad-simple-ad-badge" }
+  }
+]
