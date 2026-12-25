@@ -1,0 +1,10 @@
+# 账号登录态、缓存、编译后的过滤规则（含隐私，绝不提交）
+profiles/
+filters/
+filters-test/
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
